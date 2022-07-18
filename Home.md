@@ -8,9 +8,9 @@ Welcome to the Yelp-Clone-Project wiki!
 - user can delete one business
 
 2.  Search/filters
-search bar with 4 dropdowns underneath
--(restaurants, home services, auto services, more)
-search redirects to list of businesses with map on side
+- search bar with 4 dropdowns underneath
+(restaurants, home services, auto services, more)
+- search redirects to list of businesses with map on side
 
 3.  Map
 displayed next to list of businesses
