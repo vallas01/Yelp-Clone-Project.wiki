@@ -22,4 +22,4 @@ displayed next to list of businesses
 - all reviews for a business can be displayed 
 - user can create, update and delete a review a business
 - user can create, update and delete rating a business(1-5)
-- 
+
