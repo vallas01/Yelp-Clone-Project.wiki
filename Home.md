@@ -12,11 +12,17 @@ Welcome to the Yelp-Clone-Project wiki!
 (restaurants, home services, auto services, more)
 - search redirects to list of businesses with map on side
 
-3. Reviews
-- user can create, update and delete a review a business
+3. Reviews - full CRUD
+- user can create a business review
+- user can read a business review
+- user can update their business review
+- user can delete their business review
 
-4. Ratings
-- user can create, update and delete a rating for a business(1-5 stars)
+4. Ratings - full CRUD
+- user can create rate a business
+- user can read the average rating for a business
+- user can update their rating for a business
+- user can delete their rating for a business
 
 
 Bonus:  Map (Google API)
