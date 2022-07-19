@@ -152,10 +152,3 @@ Acceptance Criteria:
 * Any user can type keywords into the search bar and click the Search button.
 * If the search bar is not empty and the user clicks the search button, the user will be redirected to a list of songs and users whose name contains the keyword that the user typed.
 
-## Genre Collections
-* As a logged in user, I want to be able to upload a song and tag it with a genre tag.
-* As any kind of user, I should be able to click on the "Genre Playlists" button and be redirected to a list of songs that belong to a specific genre.
-
-Acceptance Criteria:
-* There should be a dropdown menu containing a variety of genres that a logged in user can tag their uploaded songs with.
-* There should be a "Playlists By Genre" button on the home/songs page that any user can click on to access playlists with songs of a certain genre.
