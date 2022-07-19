@@ -50,3 +50,77 @@ Acceptance Criteria:
 Acceptance Criteria:
 * There should be a "Log Out" button on the home page or profile page.
 * When users click the "Log Out" button, log the user out and redirect them to the home page.
+
+
+
+
+
+
+## Songs
+### Uploading Songs
+* As a logged in user, I can upload new songs to my profile...
+    * So that I can share my music to others and get exposure.
+
+Acceptance Criteria:
+* There should be an upload button in the user's profile page directed to /songs/new page to upload a new song.
+* The user can write in song details and submit an mp3 or mp4 file.
+* If the form is submitted with invalid data or file types, the form should re-render with error messages.
+* if the form is submitted correctly, the user should be redirected to the /songs page.
+
+### Viewing/Listening To Songs
+* As a logged out user, I want to be able to browse the website and view all the available songs...
+    * So that I can listen to new songs from many different artists.
+* As a logged in user, I want to be able to browse the website and view all the available songs...
+    * So that I can listen, comment, and rate new songs from many different artists.
+
+Acceptance Criteria:
+* There should be a list of songs available on the home page. 
+* The user should be able to select a song of interest and see songs details/information (name, artist, play button, etc.).
+* There should be a button that allows the user to play and pause the song.
+* The logged in user should be able to upvote and comment on the selected song.
+
+### Editing Songs
+* As a logged in user, I want to be able to edit my posted songs by clicking an Edit button associated with my song post.
+  * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
+    * I can click "Edit" to make permanent changes to the Songs I have posted.
+      * So that I can change and update the description of the song.
+      * So that I can change and update the image of the song.
+      * So that I can reupload the MP3 file of the song.
+
+Acceptance Criteria: 
+ * There should be a button that opens the edit form.
+ * Edit button should not be accessible by user that is not logged in nor by a user that is not the original poster of the song.
+ * Edit form should allow user to: delete, change, and update the description of the song; change or remove the image of the song; reupload the file of the song.
+ * There should be a "cancel" button on the form that closes the edit form.
+ * There should be a "save changes" button on the form that permanently updates the song.
+### Deleting Songs
+* As a logged in user, I want to be able to delete my posted songs by clicking a Delete button associated with the specific song.
+  * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
+    * I can click "Delete" to permanently delete a song I have posted. 
+      * So that when I no longer want to have a song posted on my account, I can remove it.
+
+Acceptance Criteria:
+ * There should be a confirmation form that pops up when user clicks the "delete" button with a message warning the user that the deletion will be permanent..
+ * When use confirms the deletion, the song should be permanently removed from the application.
+ * Delete button of a song should only be accessible by original poster of the song.
+
+# BONUS
+## Search Function
+* As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
+  * When I'm on the `/` page, there should be a search bar:
+     * I can click the search bar and type in any keywords
+        * I can click the "Search" button to search the keyword I typed in.
+           *  That should redirect me to a result page that contains songs and users whose name contains the keyword I searched.
+
+Acceptance Criteria:
+* There should be a search bar and a search button on the nav bar of the home page.
+* Any user can type keywords into the search bar and click the Search button.
+* If the search bar is not empty and the user clicks the search button, the user will be redirected to a list of songs and users whose name contains the keyword that the user typed.
+
+## Genre Collections
+* As a logged in user, I want to be able to upload a song and tag it with a genre tag.
+* As any kind of user, I should be able to click on the "Genre Playlists" button and be redirected to a list of songs that belong to a specific genre.
+
+Acceptance Criteria:
+* There should be a dropdown menu containing a variety of genres that a logged in user can tag their uploaded songs with.
+* There should be a "Playlists By Genre" button on the home/songs page that any user can click on to access playlists with songs of a certain genre.
