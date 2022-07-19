@@ -105,6 +105,20 @@ Acceptance Criteria:
  * When use confirms the deletion, the song should be permanently removed from the application.
  * Delete button of a song should only be accessible by original poster of the song.
 
+### Map
+* When I get a list of businesses from my search, I want to see a map showing all the business locations from my search result.
+    * When I'm on the `business/list` page:
+        * I want to see the map at the top of the page and a list of businesses underneath.
+        * I want to be able to scroll down through the businesses without the map moving.
+    * When I mouse over a business on the map, I want to see information pop up for that business:
+        * I would like to see the logo, name and address of the business.
+	* I would like the pop up to disappear after mouse moves away.
+    * When I click on a business location on the map, I want to be redirected to a page showing the business details.
+
+Acceptance Criteria:
+* There should be a map showing locations of each business after the search parameter is submitted.
+* The map should redirect the user to the individual business when the location is clicked.
+
 # BONUS
 ## Search Function
 * As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
