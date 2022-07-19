@@ -139,6 +139,38 @@ Acceptance criteria:
 * If I already have a review written, there should be an edit button to change the rating and description of the review. I can then save edits mdae.
 * If I already have a review written, there should be a delete button so that I can delete my own review for that business. It will be permanently deleted.
 
+
+### Search function
+* As an unregistered and unauthorized user, I want to be able to search restaurants by putting content in the search bar and clicking the search button.
+  * When I'm on the `/` or `/restaurants` pages, there should be a search bar:
+    * I can click the search bar and type in any keywords
+      * I can click the "Search" button to search the keyword I typed in.
+      * That should redirect me to a result page that contains restaurants and categories of restaurants related to the keyword I searched.
+
+Acceptance Criteria:
+* There should be a search bar and a search button on the nav bar of the home page or restaurant page.
+* Any user can type keywords into the search bar and click the search button.
+* If the search bar is not empty and the user clicks the search button, the user will be redirected to a list of restaurants or a category of restaurants related to the keyword that the user typed.
+
+### Categories
+* As a logged-in user, I want to be able to upload a business and tag it with categories of restaurants.
+* As any kind of user, I should be able to click on the different categories of restaurants and be redirected to a list of restaurants that belong to specific categories.
+
+Acceptance Criteria:
+* There should be a dropdown menu containing a variety of categories that a logged-in user can tag their uploaded restaurants with.
+* There should be an unordered list on the home/restaurants page that any user can click on to find restaurants of a category.
+
+
+### Filter
+* As a logged-in user, I want to be able to update a price tag and feature tags.
+* As any kind of user, I should be able to click on the different tags of restaurants to filter the result and be redirected to a list of restaurants that applies the filter.
+
+Acceptance Criteria:
+* There should be a drop-down menu on the update review page that logged-in user can click on to update the price range and the features it has.
+* There should be a price tag and unordered list on the home/restaurants page that contains a variety of tags that any kind of user can select.
+
+
+
 # BONUS
 ## Search Function
 * As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
