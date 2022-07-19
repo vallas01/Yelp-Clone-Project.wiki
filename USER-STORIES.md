@@ -67,43 +67,49 @@ Acceptance Criteria:
 * The user can add in details about the business including: name, location, hours, category/type of business, amenities/services offered, photos, and description.
 * If the form is submitted with invalid data the form should re-render with error messages.
 * if the form is submitted correctly, the user should be redirected to the /business/businessId page.
+* The form should have a 'Cancel' button that redirects the user back to the previous page.
 
-### Viewing/Listening To Songs
-* As a logged out user, I want to be able to browse the website and view all the available songs...
-    * So that I can listen to new songs from many different artists.
-* As a logged in user, I want to be able to browse the website and view all the available songs...
-    * So that I can listen, comment, and rate new songs from many different artists.
+### Viewing Businesses
+* As a logged out user, I want to be able to browse the website and view all the available businesses...
+    * So that I can explore and find new restaurants to eat at.
+    * So that I can see the reviews of businesses and decide whether I want to purchase food from a specific business.
+* As a logged in user, I want to be able to browse the website and view all the available businesses...
+    * So that I can rate and review a business and provide a feedback.
+    * So that I can add photos of the business.
 
 Acceptance Criteria:
-* There should be a list of songs available on the home page. 
-* The user should be able to select a song of interest and see songs details/information (name, artist, play button, etc.).
-* There should be a button that allows the user to play and pause the song.
-* The logged in user should be able to upvote and comment on the selected song.
+* There should be a list of recently reviewed businesses on the home page.
+* There should be a 'business/list' page that shows all the businesses that match the search and filter options selected by the user.
+* The user should be able to select a business of interest and see business photos and details.
+* The logged in user should be able to rate and review a specific business.
 
-### Editing Songs
-* As a logged in user, I want to be able to edit my posted songs by clicking an Edit button associated with my song post.
-  * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
-    * I can click "Edit" to make permanent changes to the Songs I have posted.
-      * So that I can change and update the description of the song.
-      * So that I can change and update the image of the song.
-      * So that I can reupload the MP3 file of the song.
+
+### Editing Businesses
+* As a logged in user, I want to be able to edit my created businesses by clicking an 'Edit' button associated with my business.
+  * When I'm on the `/businesses/:businessid` page:
+    * I can click "Edit" to make permanent changes to my business.
+      * So that I can update my business's menu. 
+      * So that I can update my business's hours
+      * So that I can update my business's description and hours. 
 
 Acceptance Criteria: 
- * There should be a button that opens the edit form.
- * Edit button should not be accessible by user that is not logged in nor by a user that is not the original poster of the song.
- * Edit form should allow user to: delete, change, and update the description of the song; change or remove the image of the song; reupload the file of the song.
- * There should be a "cancel" button on the form that closes the edit form.
- * There should be a "save changes" button on the form that permanently updates the song.
-### Deleting Songs
-* As a logged in user, I want to be able to delete my posted songs by clicking a Delete button associated with the specific song.
-  * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
-    * I can click "Delete" to permanently delete a song I have posted. 
-      * So that when I no longer want to have a song posted on my account, I can remove it.
+ * There should be a button that opens the edit form and says 'Edit Business'.
+ * Edit button should not be accessible by user that is not logged in nor by a user that is not the owner of the business.
+ * Edit form should allow user to: remove a business, update the details of the business, update the logo of the song, update the menu of the business.
+ * There should be a "Cancel" button on the form that closes the edit form.
+ * There should be a "Save Changes" button on the form that permanently updates the business.
+
+
+### Deleting Businesses
+* As a logged in user, I want to be able to delete my businesses by clicking a 'Delete' button associated with the specific business.
+  * When I'm on the `/businesses/:businessId` page:
+    * I can click "Delete" to permanently delete business I have posted. 
+      * So that if I shut down my business, I can remove it from the website
 
 Acceptance Criteria:
- * There should be a confirmation form that pops up when user clicks the "delete" button with a message warning the user that the deletion will be permanent..
- * When use confirms the deletion, the song should be permanently removed from the application.
- * Delete button of a song should only be accessible by original poster of the song.
+ * There should be a confirmation form that pops up when user clicks the "delete" button with a message warning the user that the deletion will be permanent.
+ * When user confirms the deletion, the business should be permanently removed from the application and the database.
+ * Delete button of a business should only be accessible by the logged-in owner of the business.
 
 ### Map
 * When I get a list of restaurants from my search, I want to see a map showing all the restaurant locations from my search result.
