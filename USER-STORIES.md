@@ -56,16 +56,17 @@ Acceptance Criteria:
 
 
 
-## Songs
+## Business Page
 ### Uploading Songs
-* As a logged in user, I can upload new songs to my profile...
-    * So that I can share my music to others and get exposure.
+* As a logged in user, I can create a new business...
+    * So that I can share my business with customers and get proper feedback.
+    * So that I can share pictures and easy-to-access information to potential customers.
 
 Acceptance Criteria:
-* There should be an upload button in the user's profile page directed to /songs/new page to upload a new song.
-* The user can write in song details and submit an mp3 or mp4 file.
-* If the form is submitted with invalid data or file types, the form should re-render with error messages.
-* if the form is submitted correctly, the user should be redirected to the /songs page.
+* There should be a 'create a new business' button in the navbar that directs to 'user/businesses/new' form to create a new business.
+* The user can add in details about the business including: name, location, hours, category/type of business, amenities/services offered, photos, and description.
+* If the form is submitted with invalid data the form should re-render with error messages.
+* if the form is submitted correctly, the user should be redirected to the /business/businessId page.
 
 ### Viewing/Listening To Songs
 * As a logged out user, I want to be able to browse the website and view all the available songs...
