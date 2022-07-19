@@ -112,18 +112,18 @@ Acceptance Criteria:
  * Delete button of a business should only be accessible by the logged-in owner of the business.
 
 ### Map
-* When I get a list of restaurants from my search, I want to see a map showing all the restaurant locations from my search result.
-    * When I'm on the `restaurant/list` page:
-        * I want to see the map at the top of the page and a list of restaurants underneath.
-        * I want to be able to scroll down through the restaurants without the map moving.
-    * When I mouse over a business on the map, I want to see information pop up for that restaurant:
-        * I would like to see the logo, name and address of the restaurant.
+* When I get a list of businesses from my search, I want to see a map showing all the business locations from my search result.
+    * When I'm on the `business/list` page:
+        * I want to see the map at the top of the page and a list of businesses underneath.
+        * I want to be able to scroll down through the businesses without the map moving.
+    * When I mouse over a business on the map, I want to see information pop up for that business:
+        * I would like to see the logo, name and address of the business.
 	* I would like the pop up to disappear after mouse moves away.
-    * When I click on a business location on the map, I want to be redirected to a page showing the restaurant details.
+    * When I click on a business location on the map, I want to be redirected to a page showing the business details.
 
 Acceptance Criteria:
 * There should be a map showing locations of each business after the search parameter is submitted.
-* The map should redirect the user to the individual restaurant when the location is clicked.
+* The map should redirect the user to the individual business when the location is clicked.
 
 ## Reviews / Ratings - Create
 As a logged in user, I want to be able to write and leave one review with a rating to any business. This is so that I will be able to leave helpful feedback to other users and to businesses. 
