@@ -172,14 +172,3 @@ Acceptance Criteria:
 
 
 # BONUS
-## Search Function
-* As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
-  * When I'm on the `/` page, there should be a search bar:
-     * I can click the search bar and type in any keywords
-        * I can click the "Search" button to search the keyword I typed in.
-           *  That should redirect me to a result page that contains songs and users whose name contains the keyword I searched.
-
-Acceptance Criteria:
-* There should be a search bar and a search button on the nav bar of the home page.
-* Any user can type keywords into the search bar and click the Search button.
-* If the search bar is not empty and the user clicks the search button, the user will be redirected to a list of songs and users whose name contains the keyword that the user typed.
