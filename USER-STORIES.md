@@ -119,6 +119,20 @@ Acceptance Criteria:
 * There should be a map showing locations of each business after the search parameter is submitted.
 * The map should redirect the user to the individual restaurant when the location is clicked.
 
+## Reviews / Ratings - Create
+As a logged in user, I want to be able to write and leave one review with a rating to any business. This is so that I will be able to leave helpful feedback to other users and to businesses. 
+
+## Reviews / Ratings - Update
+As a logged in user, I want to be able to update a review to my already existing review. This is so that I will be able to fix any mistakes when writing or choosing a rating.
+
+## Reviews / Ratings - Delete
+As a logged in user, I want to be able to delete my review. This is so that I will be able to remove a review if I no longer want to have that review posted on my account.
+
+Acceptance criteria:
+* When I'm on the business page, ```/business/:businessId```, there should be a box to write a review. There should also be a star rating attached.
+* If I already have a review written, there should be an edit button to change the rating and description of the review. I can then save edits mdae.
+* If I already have a review written, there should be a delete button so that I can delete my own review for that business. It will be permanently deleted.
+
 # BONUS
 ## Search Function
 * As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
