@@ -57,7 +57,7 @@ Acceptance Criteria:
 
 
 ## Business Page
-### Uploading Songs
+### Creating a Business
 * As a logged in user, I can create a new business...
     * So that I can share my business with customers and get proper feedback.
     * So that I can share pictures and easy-to-access information to potential customers.
