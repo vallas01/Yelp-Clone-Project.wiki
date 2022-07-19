@@ -12,14 +12,16 @@ Welcome to the Yelp-Clone-Project wiki!
 (restaurants, home services, auto services, more)
 - search redirects to list of businesses with map on side
 
-3.  Map
+3. Reviews
+- user can create, update and delete a review a business
+
+4. Ratings
+- user can create, update and delete a rating for a business(1-5 stars)
+
+
+Bonus:  Map (Google API)
 displayed next to list of businesses
 - all businesses are displayed on map
 - mouse over location shows business detail
 - click on location redirects to individual business page
-
-4. Reviews/Ratings
-- all reviews for a business can be displayed 
-- user can create, update and delete a review a business
-- user can create, update and delete rating a business(1-5)
 
