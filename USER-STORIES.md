@@ -56,22 +56,22 @@ Acceptance Criteria:
 
 
 
-## Business Page
+## Businesses
 ### Creating a Business
 * As a logged in user, I can create a new business...
     * So that I can share my business with customers and get proper feedback.
     * So that I can share pictures and easy-to-access information to potential customers.
 
 Acceptance Criteria:
-* There should be a 'create a new business' button in the navbar that directs to 'user/businesses/new' form to create a new business.
-* The user can add in details about the business including: name, location, hours, category/type of business, amenities/services offered, photos, and description.
+* There should be a 'create a new business' button in the navbar that directs to ```user/businesses/new``` form to create a new business.
+* The user can add in details about the business including: name, location, hours, category/type of restaurant, menu/food offered, photos, and description.
 * If the form is submitted with invalid data the form should re-render with error messages.
-* if the form is submitted correctly, the user should be redirected to the /business/businessId page.
+* if the form is submitted correctly, the user should be redirected to the ```/business/businessId``` page.
 * The form should have a 'Cancel' button that redirects the user back to the previous page.
 
 ### Viewing Businesses
 * As a logged out user, I want to be able to browse the website and view all the available businesses...
-    * So that I can explore and find new restaurants to eat at.
+    * So that I can explore and find new businesses to eat at.
     * So that I can see the reviews of businesses and decide whether I want to purchase food from a specific business.
 * As a logged in user, I want to be able to browse the website and view all the available businesses...
     * So that I can rate and review a business and provide a feedback.
@@ -79,14 +79,14 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 * There should be a list of recently reviewed businesses on the home page.
-* There should be a 'business/list' page that shows all the businesses that match the search and filter options selected by the user.
+* There should be a ```business/list``` page that shows all the businesses that match the search and filter options selected by the user.
 * The user should be able to select a business of interest and see business photos and details.
 * The logged in user should be able to rate and review a specific business.
 
 
 ### Editing Businesses
 * As a logged in user, I want to be able to edit my created businesses by clicking an 'Edit' button associated with my business.
-  * When I'm on the `/businesses/:businessid` page:
+  * When I'm on the ```/businesses/:businessid``` page:
     * I can click "Edit" to make permanent changes to my business.
       * So that I can update my business's menu. 
       * So that I can update my business's hours
@@ -102,7 +102,7 @@ Acceptance Criteria:
 
 ### Deleting Businesses
 * As a logged in user, I want to be able to delete my businesses by clicking a 'Delete' button associated with the specific business.
-  * When I'm on the `/businesses/:businessId` page:
+  * When I'm on the ```/businesses/:businessId``` page:
     * I can click "Delete" to permanently delete business I have posted. 
       * So that if I shut down my business, I can remove it from the website
 
