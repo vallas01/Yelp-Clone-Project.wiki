@@ -140,7 +140,7 @@ Acceptance criteria:
 * If I already have a review written, there should be a delete button so that I can delete my own review for that business. It will be permanently deleted.
 
 
-### Search function
+## Search function
 * As an unregistered and unauthorized user, I want to be able to search restaurants by putting content in the search bar and clicking the search button.
   * When I'm on the `/` or `/restaurants` pages, there should be a search bar:
     * I can click the search bar and type in any keywords
@@ -161,7 +161,7 @@ Acceptance Criteria:
 * There should be an unordered list on the home/restaurants page that any user can click on to find restaurants of a category.
 
 
-### Filter
+## Filter
 * As a logged-in user, I want to be able to update a price tag and feature tags.
 * As any kind of user, I should be able to click on the different tags of restaurants to filter the result and be redirected to a list of restaurants that applies the filter.
 
