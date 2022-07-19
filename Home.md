@@ -19,7 +19,7 @@ Welcome to the Yelp-Clone-Project wiki!
 - user can delete their business review
 
 4. Ratings - full CRUD
-- user can create rate a business
+- user can create a rating for a business (give business 1-5 stars)
 - user can read the average rating for a business
 - user can update their rating for a business
 - user can delete their rating for a business
