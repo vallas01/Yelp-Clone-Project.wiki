@@ -161,14 +161,22 @@ Acceptance Criteria:
 * There should be an unordered list on the home/restaurants page that any user can click on to find restaurants of a category.
 
 
-## Filter
-* As a logged-in user, I want to be able to update a price tag and feature tags.
-* As any kind of user, I should be able to click on the different tags of restaurants to filter the result and be redirected to a list of restaurants that applies the filter.
+## Price range
+* As a logged-in user, I want to be able to update a price range.
+* As any kind of user, I should be able to click on the different price range of restaurants to filter the result and be redirected to a list of restaurants that applies the filter.
 
 Acceptance Criteria:
-* There should be a drop-down menu on the update review page that logged-in user can click on to update the price range and the features it has.
-* There should be a price tag and unordered list on the home/restaurants page that contains a variety of tags that any kind of user can select.
+* There should be 4 options of price range on the update review page that logged-in users can click on to update the price range it has.
+* There should be a price range on the `/home` or `/restaurants` page that any kind of user can view.
 
 
 
 # BONUS
+
+## Amenities
+* As a logged-in user, I want to be able to update amenity tags.
+* As any kind of user, I should be able to click on the different amenities of restaurants to filter the result and be redirected to a list of restaurants that applies the filter.
+
+Acceptance Criteria:
+* There should be options on the update review page that logged-in users can click on to update the amenities it has.
+* There should be an unordered list on the `/home` or `/restaurants` page that contains a variety of tags that any kind of user can select to filter the restaurant.
