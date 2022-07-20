@@ -53,7 +53,7 @@
 | id | integer | not null, pk |
 | user_id | integer | not null, foreign key|
 | restaurant_id | integer | not null, foreign key|
-| review_id | integer | not null, foreign key|
+| review_id | integer | nullable, foreign key|
 | title | string | not null |
 | img_url | text | not null |
 | created_at | timestamp | not null |
