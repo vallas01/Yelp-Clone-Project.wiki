@@ -1,4 +1,4 @@
-# FEATURES
+# Features
 1.  Business Page - full CRUD
 - user can enter a new business
 - can display all businesses after search (clickable) 
