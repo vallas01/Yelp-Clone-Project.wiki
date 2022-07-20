@@ -1,4 +1,3 @@
-Welcome to the Yelp-Clone-Project wiki!
 # FEATURES
 1.  Business Page - full CRUD
 - user can enter a new business
