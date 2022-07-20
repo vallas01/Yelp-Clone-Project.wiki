@@ -11,7 +11,7 @@
 | address | string | not null |
 | city | string | not null |
 | state | string | not null |
-| zip | int | not null |
+| zip | integer | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
@@ -24,11 +24,11 @@
 | address | string | not null, unique |
 | city | string | not null |
 | state | string | not null |
-| zip | int | not null |
+| zip | integer | not null |
 | description | text | not null |
-| price | int | not null |
-| lat | int | not null |
-| lng | int | not null |
+| price | integer | not null |
+| lat | integer | not null |
+| lng | integer | not null |
 | logo | text | nullable |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
@@ -41,7 +41,7 @@
 | user_id | integer | not null, foreign key|
 | restaurant_id | integer | not null, foreign key|
 | text | text | not null |
-| rating | int | not null |
+| rating | integer | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * `user_id` references `users` table
