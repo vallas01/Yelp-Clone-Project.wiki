@@ -17,11 +17,11 @@
 - user can update their business review
 - user can delete their business review
 
-4. Ratings - full CRUD
-- user can create a rating for a business (give business 1-5 stars)
-- user can read the average rating for a business
-- user can update their rating for a business
-- user can delete their rating for a business
+4. Images - full CRUD
+- user can post an image for a business or to go with a review.
+- user can view all the images of any business and any review
+- user can update the title of their image.
+- user can delete their image.
 
 
 Bonus:  Map (Google API)
