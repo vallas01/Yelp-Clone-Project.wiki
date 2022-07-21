@@ -1,24 +1,18 @@
 ```store = {
-    session: {},
-    userAlbums: {
-        albumId: {
-            albumData,
-            images: {
-                imageId: {
-                    imageData,
-                    user: {userData of whoever uploaded image}
-                }
-            },
-            optionalOrderedList: []
-        },
-    singleImage: { //optional
-            imageData,
-            user: {userData of whoever uploaded image},
-            comments: {
-                normalizedComments,
-                user: {user who left review}
-            },
-            optionalOrderedList: []
-        },
-    allImages: [array of images for the splash page potentially, or all images for a specific album]
-}"```
+    session: {
+      user: {user data}
+    },
+    restaurants: {
+      all_restaurant_ids: [list of all restaurant ids],
+      restaurant_id: {restaurant data},
+    reviews: {
+     review_id: {
+       review data,
+       images: {
+         image_id: {image data}
+       }
+    },
+    images: {
+     image_id: {image data}
+    }
+}
