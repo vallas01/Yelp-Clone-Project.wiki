@@ -7,10 +7,7 @@
       restaurant_id: {restaurant data},
     reviews: {
      review_id: {
-       review data,
-       images: {
-         image_id: {image data}
-       }
+       review data
     },
     images: {
      image_id: {image data}
