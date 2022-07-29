@@ -56,60 +56,60 @@ Acceptance Criteria:
 
 
 
-## Businesses
-### Creating a Business
-* As a logged in user, I can create a new business...
-    * So that I can share my business with customers and get proper feedback.
+## Restaurants
+### Creating a Restaurant
+* As a logged in user, I can create a new restaurant...
+    * So that I can share my restaurant with customers and get proper feedback.
     * So that I can share pictures and easy-to-access information to potential customers.
 
 Acceptance Criteria:
-* There should be a 'create a new business' button in the navbar that directs to ```user/businesses/new``` form to create a new business.
-* The user can add in details about the business including: name, location, hours, category/type of restaurant, menu/food offered, photos, and description.
+* There should be a 'create a new restaurant' button in the navbar that directs to ```user/restaurants/new``` form to create a new restaurant.
+* The user can add in details about the restaurant including: name, location, hours, category/type of restaurant, menu/food offered, photos, and description.
 * If the form is submitted with invalid data the form should re-render with error messages.
-* if the form is submitted correctly, the user should be redirected to the ```/business/businessId``` page.
+* if the form is submitted correctly, the user should be redirected to the ```/restaurant/restaurantId``` page.
 * The form should have a 'Cancel' button that redirects the user back to the previous page.
 
-### Viewing Businesses
-* As a logged out user, I want to be able to browse the website and view all the available businesses...
-    * So that I can explore and find new businesses to eat at.
-    * So that I can see the reviews of businesses and decide whether I want to purchase food from a specific business.
-* As a logged in user, I want to be able to browse the website and view all the available businesses...
-    * So that I can rate and review a business and provide a feedback.
-    * So that I can add photos of the business.
+### Viewing Restaurants
+* As a logged out user, I want to be able to browse the website and view all the available restaurants...
+    * So that I can explore and find new restaurants to eat at.
+    * So that I can see the reviews of restaurants and decide whether I want to purchase food from a specific restaurant.
+* As a logged in user, I want to be able to browse the website and view all the available restaurants...
+    * So that I can rate and review a restaurant and provide a feedback.
+    * So that I can add photos of the restaurant.
 
 Acceptance Criteria:
-* There should be a list of recently reviewed businesses on the home page.
-* There should be a ```business/list``` page that shows all the businesses that match the search and filter options selected by the user.
-* The user should be able to select a business of interest and see business photos and details.
-* The logged in user should be able to rate and review a specific business.
+* There should be a list of recently reviewed restaurantson the home page.
+* There should be a ```restaurant/list``` page that shows all the businesses that match the search and filter options selected by the user.
+* The user should be able to select a business of interest and see restaurant photos and details.
+* The logged in user should be able to rate and review a specific restaurant.
 
 
-### Editing Businesses
-* As a logged in user, I want to be able to edit my created businesses by clicking an 'Edit' button associated with my business.
-  * When I'm on the ```/businesses/:businessid``` page:
-    * I can click "Edit" to make permanent changes to my business.
-      * So that I can update my business's menu. 
-      * So that I can update my business's hours
-      * So that I can update my business's description and hours. 
+### Editing Restaurants
+* As a logged in user, I want to be able to edit my created restaurants by clicking an 'Edit' button associated with my restaurant.
+  * When I'm on the ```/restaurants/:restaurantid``` page:
+    * I can click "Edit" to make permanent changes to my restaurant.
+      * So that I can update my restaurant's menu. 
+      * So that I can update my restaurant's hours
+      * So that I can update my restaurant's description and hours. 
 
 Acceptance Criteria: 
- * There should be a button that opens the edit form and says 'Edit Business'.
- * Edit button should not be accessible by user that is not logged in nor by a user that is not the owner of the business.
- * Edit form should allow user to: remove a business, update the details of the business, update the logo of the song, update the menu of the business.
+ * There should be a button that opens the edit form and says 'Edit Restaurant'.
+ * Edit button should not be accessible by user that is not logged in nor by a user that is not the owner of the restaurant.
+ * Edit form should allow user to: remove a restaurant, update the details of the restaurant, update the logo of the song, update the menu of the restaurant.
  * There should be a "Cancel" button on the form that closes the edit form.
- * There should be a "Save Changes" button on the form that permanently updates the business.
+ * There should be a "Save Changes" button on the form that permanently updates the restaurant.
 
 
-### Deleting Businesses
-* As a logged in user, I want to be able to delete my businesses by clicking a 'Delete' button associated with the specific business.
+### Deleting Restaurants
+* As a logged in user, I want to be able to delete my restaurants by clicking a 'Delete' button associated with the specific restaurant.
   * When I'm on the ```/businesses/:businessId``` page:
-    * I can click "Delete" to permanently delete business I have posted. 
-      * So that if I shut down my business, I can remove it from the website
+    * I can click "Delete" to permanently delete restaurants I have posted. 
+      * So that if I shut down my restaurant, I can remove it from the website
 
 Acceptance Criteria:
  * There should be a confirmation form that pops up when user clicks the "delete" button with a message warning the user that the deletion will be permanent.
- * When user confirms the deletion, the business should be permanently removed from the application and the database.
- * Delete button of a business should only be accessible by the logged-in owner of the business.
+ * When user confirms the deletion, the restaurant should be permanently removed from the application and the database.
+ * Delete button of a restaurant should only be accessible by the logged-in owner of the business.
 
 ### Map
 * When I get a list of businesses from my search, I want to see a map showing all the business locations from my search result.
