@@ -1,8 +1,8 @@
 # Features
 1.  Restaurant Page - full CRUD
 - user can enter a new restaurant
-- can display all businesses after search (clickable) 
-- can display one restaurant (from map or after click on business search list)
+- can display all restaurants after search (clickable) 
+- can display one restaurant (from map or after click on restaurant search list)
 - user can update one restaurant
 - user can delete one restaurant
 
